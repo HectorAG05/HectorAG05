@@ -30,6 +30,38 @@ Desarrollo integral de un tema personalizado para una tienda de donas artesanale
 * **Tecnologías:** PHP, JavaScript Vanilla, Tailwind CSS.
 * **Funcionalidad:** Implementación de un carrito de compras dinámico con persistencia de datos y cierre de pedido mediante integración con la API de WhatsApp.
 * **Logro Técnico:** Creación de una interfaz fluida sin recargas de página, optimizando la experiencia del usuario (UX).
+💼 Proyectos Destacados
+
+📅 Smart-Booking
+
+Sistema de Reservas Inteligente para WordPress
+
+Plugin profesional con:
+
+•
+✅ Validación anti-overbooking (servidor)
+
+•
+📅 Calendario interactivo (FullCalendar.js)
+
+•
+📱 Interfaz 100% responsive
+
+•
+🔔 Notificaciones WhatsApp automáticas
+
+•
+🛡️ Seguridad robusta (consultas preparadas, nonces)
+
+•
+🚀 REST API completa
+
+•
+📊 Dashboard administrativo
+
+Stack: PHP 8.0+, MySQL, JavaScript ES6+, Tailwind CSS, FullCalendar.js
+
+
 
 ---
 
